@@ -34,5 +34,5 @@ The best place to get involved with the competition is the discord server linked
 
 ## When do the competitions start:
 Colorado has two competitions this season:
-- Saturday 8/22/26, from 9a - 3p, at Monumental Impact (866 CO-105, Palmer Lake, CO 80133; map link: https://maps.app.goo.gl/XPKm1HUzAUFvehzc6)
+- Saturday 10/24/26, from 9a - 3p at Lib21C in CO Springs (map link: https://maps.app.goo.gl/LprvVhHfYpDvK6uR9)
 - Saturday 11/21/26, from 8a - 4p at a great venue in Monument, CO (Waiting to recieve more spesifics). This will be at the "MITEE Gobble Squabble"
