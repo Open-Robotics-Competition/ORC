@@ -8,7 +8,8 @@ layout: "simple"
   {{< figure src="img/ORC.png" alt="ORC Logo" class="w-32 h-32 object-contain" >}}
 
   <div class="flex gap-4">
-    {{< button href="https://openroboticscompetition.my.canva.site/s1-game-manual" target="_blank" >}} Game rules {{< /button >}}
+    {{< button href="https://openroboticscompetition.my.canva.site/s2-game-manual" target="_blank" >}} Game rules {{< /button >}}
+    {{< button href="https://cad.onshape.com/documents/11dfccc8347ea8c8a975baf9/w/488713ddb1a19f5edc09c891/e/4956513b7e8380cab11c1738" target="_blank" >}} Current field CAD{{< /button >}}
     {{< button href="https://discord.gg/wjZhSPXY8J" target="_blank" >}} Discord {{< /button >}}
   </div>
 
