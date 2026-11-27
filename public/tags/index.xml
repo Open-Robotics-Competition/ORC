@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Tags on Blowfish</title>
-    <link>http://localhost:1313/tags/</link>
-    <description>Recent content in Tags on Blowfish</description>
+    <title>Tags on ORC: An Open Robotics Competition for all</title>
+    <link>http://localhost:37349/tags/</link>
+    <description>Recent content in Tags on ORC: An Open Robotics Competition for all</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <copyright>© 2026 </copyright>
-    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <managingEditor>me@dragonblade316.net (Open Robotics Competition)</managingEditor>
+    <webMaster>me@dragonblade316.net (Open Robotics Competition)</webMaster>
+    <copyright>© 2026 Open Robotics Competition</copyright>
+    <atom:link href="http://localhost:37349/tags/index.xml" rel="self" type="application/rss+xml" />
     
   </channel>
 </rss>
