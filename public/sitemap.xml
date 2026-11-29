@@ -4,7 +4,19 @@
 
   <url>
     <loc>http://localhost:37349/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-29T02:04:16-07:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:37349/resources/recomended-parts/</loc>
+    <lastmod>2026-11-29T02:04:16-07:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:37349/resources/</loc>
+    <lastmod>2026-11-29T02:04:16-07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -23,11 +35,6 @@
   <url>
     <loc>http://localhost:37349/seasons/season-1-liftoff/</loc>
     <lastmod>2026-04-11T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:37349/resources/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

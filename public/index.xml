@@ -9,7 +9,17 @@
     <managingEditor>me@dragonblade316.net (Open Robotics Competition)</managingEditor>
     <webMaster>me@dragonblade316.net (Open Robotics Competition)</webMaster>
     <copyright>© 2026 Open Robotics Competition</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:37349/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 29 Nov 2026 02:04:16 -0700</lastBuildDate><atom:link href="http://localhost:37349/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Recomended Parts</title>
+      <link>http://localhost:37349/resources/recomended-parts/</link>
+      <pubDate>Sun, 29 Nov 2026 02:04:16 -0700</pubDate>
+      <author>me@dragonblade316.net (Open Robotics Competition)</author>
+      <guid>http://localhost:37349/resources/recomended-parts/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>Season 2 Overload</title>
